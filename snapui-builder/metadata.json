@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Portfolio",
+  "description": "A premium minimal portfolio for a digital product designer featuring case studies, services, experience, and contact forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
